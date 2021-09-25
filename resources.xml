@@ -1,0 +1,8 @@
+<resources>
+	<resource path="icons/tabfile.png">
+		<author>Oxygen Icon Theme</author>
+		<license>LGPLv3+</license>
+		<source>oxygen-icons-svg/icons/mimetypes/text-plain.svg</source>
+		<comment></comment>
+	</resource>
+</resources>

@@ -1,40 +1,46 @@
-|   | Format                                                                |   |    Extension    |Read|Write|
-|:-:|-----------------------------------------------------------------------|:-:|:---------------:|:--:|:---:|
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/aard2-48px.png" height="32"/> | [Aard 2 (slob)](http://aarddict.org)                                  |🔢 | .slob           | ✔  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/lingvo-48px.png" height="32"/> | ABBYY Lingvo DSL                                                      |📝 | .dsl            | ✔  |     |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/apple-48px.png" height="32"/> | AppleDict Binary                                                      |🔢 |.dictionary      | ✔  | ❌  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/apple-48px.png" height="32"/> |  AppleDict Source                                                      |📁 |                 |    |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/babylon-48px.png" height="32"/> | Babylon                                                               |🔢 | .bgl            | ✔  | ❌  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/cc_cedict-48px.png" height="32"/> | [CC-CEDICT](https://cc-cedict.org/wiki) (Chinese)                     |📝 |                 | ✔  | ❌  |
-| | [cc-kedict](https://github.com/mhagiwara/cc-kedict) (Korean)          |📝 |                 | ✔  | ❌  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/csv-48px.png" height="32"/> | CSV                                                                   |📝 | .csv            | ✔  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/dict_cc-48px.png" height="32"/> | Dict.cc (SQLite3, German)                                             |🔢 |                 | ✔  |     |
-| | DICT.org / Dictd server                                               |📁 | (📝.index)      | ✔  |  ✔  |
-| | DICT.org / dictfmt source file                                        |📝 | (.dtxt)         |    |  ✔  |
-| | [dictunformat](https://linux.die.net/man/1/dictunformat) output file  |📝 | (.dictunformat) | ✔  |     |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/DictionaryForMIDs-48px.png" height="32"/> | [DictionaryForMIDs](http://dictionarymid.sourceforge.net)             |📁 | (📁.mids)       | ✔  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/digitalnk-48px.png" height="32"/> | [DigitalNK](https://github.com/digitalprk/dicrs) (SQLite3, N-Korean)  |🔢 |                 | ✔  |     |
-| | EDLIN                                                                 |📁 | .edlin          | ✔  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/epub-48px.png" height="32"/> | EPUB-2 E-Book                                                         |📦 | .epub           |❌  |  ✔  |
-| | [FreeDict](https://freedict.org)                                      |📝 | .tei            | ✔  |  ✔  |
-| | [Gettext Source](https://www.gnu.org/software/gettext)                |📝 | .po             | ✔  |  ✔  |
-| | HTML Directory (by file size)                                         |📁 |                 |❌  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/jmdict-edrdg-48px.png" height="32"/> | [JMDict](https://www.edrdg.org/jmdict/j_jmdict.html) (Japanese)       |📝 |                 | ✔  | ❌  |
-| | JSON                                                                  |📝 | .json           |    |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/kobo-48px.png" height="32"/> | Kobo E-Reader Dictionary                                              |📦 | .kobo.zip       |❌  |  ✔  |
-| | [Kobo E-Reader Dictfile](https://github.com/pgaskin/dictutil)         |📝 | .df             | ✔  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/lingoes-48px.png" height="32"/> | [Lingoes Source](http://www.lingoes.net/en/dictionary/dict_format.php)|📝 | .ldf            | ✔  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/octopus-mdict-48px.png" height="32"/> | Octopus MDict                                                         |🔢 | .mdx            | ✔  | ❌  |
-| | [Sdictionary Binary](http://swaj.net/sdict/)                          |🔢 | .dct            | ✔  |     |
-| | [Sdictionary Source](http://swaj.net/sdict/create-dicts.html)         |📝 | .sdct           |    |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/sql-48px.png" height="32"/> | SQL                                                                   |📝 | .sql            |❌  |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/stardict-48px.png" height="32"/> | StarDict                                                              |📁 | (📝.ifo)        | ✔  |  ✔  |
-| 📝 | [Tabfile](https://en.wikipedia.org/wiki/Tab-separated_values)         |📝 |.txt, .tab       | ✔  |  ✔  |
-| | TreeDict                                                              |📁 |                 |    |  ✔  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/wiktionary-48px.png" height="32"/> | Wiktionary Dump                                                       |📝 | .xml            | ✔  | ❌  |
-| | [Wordset.org](https://github.com/wordset/wordset-dictionary)          |📁 |                 | ✔  |     |
-| | [XDXF](https://github.com/soshial/xdxf_makedict)                      |📝 | .xdxf           | ✔  | ❌  |
-| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/kiwix-48px.png" height="32"/> | Zim ([Kiwix](https://github.com/kiwix))                               |🔢 | .zim            | ✔  |     |
+
+|   | Description |   | Read | Write| Doc Link |
+|:-:| ----------- |:-:|:----:|:----:| -------- |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/aard2_slob.png" height="32"/> | Aard 2 (.slob) | 🔢 | ✔ | ✔ | [aard2_slob.md](https://github.com/ilius/pyglossary/blob/master/doc/p/aard2_slob.md) |
+|  | ABC Medical Notes (SQLite3) | 🔢 | ✔ | ✔ | [abc_medical_notes.md](https://github.com/ilius/pyglossary/blob/master/doc/p/abc_medical_notes.md) |
+|  | Almaany.com (SQLite3) | 🔢 | ✔ | ✔ | [almaany.md](https://github.com/ilius/pyglossary/blob/master/doc/p/almaany.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/appledict.png" height="32"/> | AppleDict Source | 📁 |  |  | [appledict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/appledict.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/appledict_bin.png" height="32"/> | AppleDict Binary | 🔢 | ✔ | ❌ | [appledict_bin.md](https://github.com/ilius/pyglossary/blob/master/doc/p/appledict_bin.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/babylon_bgl.png" height="32"/> | Babylon (.BGL) | 🔢 | ✔ | ❌ | [babylon_bgl.md](https://github.com/ilius/pyglossary/blob/master/doc/p/babylon_bgl.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/cc_cedict.png" height="32"/> | CC-CEDICT | 📝 | ✔ | ❌ | [cc_cedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/cc_cedict.md) |
+|  | cc-kedict | 📝 | ✔ | ❌ | [cc_kedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/cc_kedict.md) |
+|  | Crawler Directory | 📁 | ✔ | ✔ | [crawler_dir.md](https://github.com/ilius/pyglossary/blob/master/doc/p/crawler_dir.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/csv.png" height="32"/> | CSV (.csv) | 📝 | ✔ | ✔ | [csv.md](https://github.com/ilius/pyglossary/blob/master/doc/p/csv.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/dicformids.png" height="32"/> | DictionaryForMIDs | 📁 | ✔ | ✔ | [dicformids.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dicformids.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/dict_cc.png" height="32"/> | Dict.cc (SQLite3) | 🔢 | ✔ | ✔ | [dict_cc.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dict_cc.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/dict_cc_split.png" height="32"/> | Dict.cc (SQLite3) - Split | 🔢 | ✔ | ✔ | [dict_cc_split.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dict_cc_split.md) |
+|  | DICT.org file format (.index) | 📁 | ✔ | ✔ | [dict_org.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dict_org.md) |
+|  | DICT.org dictfmt source file | 📝 |  |  | [dict_org_source.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dict_org_source.md) |
+|  | dictunformat output file | 📝 | ✔ | ✔ | [dictunformat.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dictunformat.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/digitalnk.png" height="32"/> | DigitalNK (SQLite3, N-Korean) | 🔢 | ✔ | ✔ | [digitalnk.md](https://github.com/ilius/pyglossary/blob/master/doc/p/digitalnk.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/dsl.png" height="32"/> | ABBYY Lingvo DSL (.dsl) | 📝 | ✔ | ✔ | [dsl.md](https://github.com/ilius/pyglossary/blob/master/doc/p/dsl.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/epub2.png" height="32"/> | EPUB-2 E-Book | 📦 | ❌ |  | [epub2.md](https://github.com/ilius/pyglossary/blob/master/doc/p/epub2.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/kobo.png" height="32"/> | Kobo E-Reader Dictionary | 📦 | ❌ |  | [kobo.md](https://github.com/ilius/pyglossary/blob/master/doc/p/kobo.md) |
+|  | Kobo E-Reader Dictfile (.df) | 📝 | ✔ | ✔ | [ebook_kobo_dictfile.md](https://github.com/ilius/pyglossary/blob/master/doc/p/ebook_kobo_dictfile.md) |
+|  | Mobipocket (.mobi) E-Book | 📦 | ❌ |  | [mobi.md](https://github.com/ilius/pyglossary/blob/master/doc/p/mobi.md) |
+|  | EDLIN | 📁 | ✔ | ✔ | [edlin.md](https://github.com/ilius/pyglossary/blob/master/doc/p/edlin.md) |
+|  | FreeDict (.tei) | 📝 | ✔ | ❌ | [freedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/freedict.md) |
+|  | Gettext Source (.po) | 📝 | ✔ | ✔ | [gettext_po.md](https://github.com/ilius/pyglossary/blob/master/doc/p/gettext_po.md) |
+|  | HTML Directory | 📁 |  |  | [html_dir.md](https://github.com/ilius/pyglossary/blob/master/doc/p/html_dir.md) |
+|  | Glossary Info (.info) | 📝 | ❌ | ✔ | [info.md](https://github.com/ilius/pyglossary/blob/master/doc/p/info.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/jmdict.png" height="32"/> | JMDict | 📝 | ✔ | ❌ | [jmdict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/jmdict.md) |
+|  | JSON (.json) | 📝 |  |  | [json.md](https://github.com/ilius/pyglossary/blob/master/doc/p/json.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/lingoes_ldf.png" height="32"/> | Lingoes Source (.ldf) | 📝 | ✔ | ✔ | [lingoes_ldf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/lingoes_ldf.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/octopus_mdict.png" height="32"/> | Octopus MDict (.mdx) | 🔢 | ✔ | ❌ | [octopus_mdict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/octopus_mdict.md) |
+|  | Sdictionary Binary(dct) | 🔢 | ✔ | ✔ | [sdict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/sdict.md) |
+|  | Sdictionary Source (.sdct) | 📝 |  |  | [sdict_source.md](https://github.com/ilius/pyglossary/blob/master/doc/p/sdict_source.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/sql.png" height="32"/> | SQL (.sql) | 📝 | ❌ |  | [sql.md](https://github.com/ilius/pyglossary/blob/master/doc/p/sql.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/stardict.png" height="32"/> | StarDict (.ifo) | 📁 | ✔ | ✔ | [stardict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/tabfile.png" height="32"/> | Tabfile (.txt, .dic) | 📝 | ✔ | ✔ | [tabfile.md](https://github.com/ilius/pyglossary/blob/master/doc/p/tabfile.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/wiktionary_dump.png" height="32"/> | Wiktionary Dump (.xml) | 📝 | ✔ | ❌ | [wiktionary_dump.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wiktionary_dump.md) |
+|  | Wordset.org JSON directory | 📁 | ✔ | ✔ | [wordset.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wordset.md) |
+|  | XDXF (.xdxf) | 📝 | ✔ | ❌ | [xdxf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/xdxf.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/zim.png" height="32"/> | Zim (.zim, for Kiwix) | 🔢 | ✔ | ✔ | [zim.md](https://github.com/ilius/pyglossary/blob/master/doc/p/zim.md) |
 
 Legend:
 - 📁	Directory
