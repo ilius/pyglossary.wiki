@@ -27,7 +27,6 @@
 |  | Mobipocket (.mobi) E-Book | 📦 | ❌ | ✔ | [mobi.md](https://github.com/ilius/pyglossary/blob/master/doc/p/mobi.md) |
 |  | EDLIN | 📁 | ✔ | ✔ | [edlin.md](https://github.com/ilius/pyglossary/blob/master/doc/p/edlin.md) |
 |  | FreeDict (.tei) | 📝 | ✔ | ❌ | [freedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/freedict.md) |
-|  | Gettext Binary (mo) | 🔢 |  |  | [gettext_mo.md](https://github.com/ilius/pyglossary/blob/master/doc/p/gettext_mo.md) |
 |  | Gettext Source (.po) | 📝 | ✔ | ✔ | [gettext_po.md](https://github.com/ilius/pyglossary/blob/master/doc/p/gettext_po.md) |
 |  | HTML Directory | 📁 |  | ✔ | [html_dir.md](https://github.com/ilius/pyglossary/blob/master/doc/p/html_dir.md) |
 |  | Glossary Info (.info) | 📝 | ❌ | ✔ | [info.md](https://github.com/ilius/pyglossary/blob/master/doc/p/info.md) |
@@ -42,6 +41,7 @@
 |  | StarDict Textual File (.xml) | 📝 | ✔ | ✔ | [stardict_textual.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict_textual.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/tabfile.png" height="32"/> | Tabfile (.txt, .dic) | 📝 | ✔ | ✔ | [tabfile.md](https://github.com/ilius/pyglossary/blob/master/doc/p/tabfile.md) |
 |  | Test Format File(.test) | 📝 | ✔ | ✔ | [testformat.md](https://github.com/ilius/pyglossary/blob/master/doc/p/testformat.md) |
+|  | Wiktextract (.jsonl) | 📝 | ✔ |  | [wiktextract.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wiktextract.md) |
 |  | Wordset.org JSON directory | 📁 | ✔ |  | [wordset.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wordset.md) |
 |  | XDXF (.xdxf) | 📝 | ✔ | ❌ | [xdxf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/xdxf.md) |
 |  | Yomichan (.zip) | 📦 |  | ✔ | [yomichan.md](https://github.com/ilius/pyglossary/blob/master/doc/p/yomichan.md) |
