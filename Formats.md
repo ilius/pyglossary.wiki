@@ -24,7 +24,7 @@
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/epub2.png" height="32"/> | EPUB-2 E-Book | 📦 | ❌ | ✔ | [epub2.md](https://github.com/ilius/pyglossary/blob/master/doc/p/epub2.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/kobo.png" height="32"/> | Kobo E-Reader Dictionary | 📦 | ❌ | ✔ | [kobo.md](https://github.com/ilius/pyglossary/blob/master/doc/p/kobo.md) |
 |  | Kobo E-Reader Dictfile (.df) | 📝 | ✔ | ✔ | [kobo_dictfile.md](https://github.com/ilius/pyglossary/blob/master/doc/p/kobo_dictfile.md) |
-|  | Mobipocket (.mobi) E-Book | 📦 | ❌ | ✔ | [mobi.md](https://github.com/ilius/pyglossary/blob/master/doc/p/mobi.md) |
+| <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/mobi.png" height="32"/> | Mobipocket (.mobi) E-Book | 📦 | ❌ | ✔ | [mobi.md](https://github.com/ilius/pyglossary/blob/master/doc/p/mobi.md) |
 |  | EDLIN | 📁 | ✔ | ✔ | [edlin.md](https://github.com/ilius/pyglossary/blob/master/doc/p/edlin.md) |
 |  | FreeDict (.tei) | 📝 | ✔ | ❌ | [freedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/freedict.md) |
 |  | Gettext Source (.po) | 📝 | ✔ | ✔ | [gettext_po.md](https://github.com/ilius/pyglossary/blob/master/doc/p/gettext_po.md) |
