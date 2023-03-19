@@ -32,7 +32,7 @@
 |  | Glossary Info (.info) | 📝 | ❌ | ✔ | [info.md](https://github.com/ilius/pyglossary/blob/master/doc/p/info.md) |
 |  | IUPAC goldbook (.xml) | 📝 | ✔ |  | [iupac_goldbook.md](https://github.com/ilius/pyglossary/blob/master/doc/p/iupac_goldbook.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/jmdict.png" height="32"/> | JMDict | 📝 | ✔ | ❌ | [jmdict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/jmdict.md) |
-|  | JMnedict | 📝 | ✔ |  | [jmnedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/jmnedict.md) |
+|  | JMnedict | 📝 | ✔ | ❌ | [jmnedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/jmnedict.md) |
 |  | JSON (.json) | 📝 |  | ✔ | [json.md](https://github.com/ilius/pyglossary/blob/master/doc/p/json.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/lingoes_ldf.png" height="32"/> | Lingoes Source (.ldf) | 📝 | ✔ | ✔ | [lingoes_ldf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/lingoes_ldf.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/octopus_mdict.png" height="32"/> | Octopus MDict (.mdx) | 🔢 | ✔ | ❌ | [octopus_mdict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/octopus_mdict.md) |
@@ -41,7 +41,7 @@
 |  | StarDict Textual File (.xml) | 📝 | ✔ | ✔ | [stardict_textual.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict_textual.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/tabfile.png" height="32"/> | Tabfile (.txt, .dic) | 📝 | ✔ | ✔ | [tabfile.md](https://github.com/ilius/pyglossary/blob/master/doc/p/tabfile.md) |
 |  | Test Format File(.test) | 📝 | ✔ | ✔ | [testformat.md](https://github.com/ilius/pyglossary/blob/master/doc/p/testformat.md) |
-|  | Wiktextract (.jsonl) | 📝 | ✔ |  | [wiktextract.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wiktextract.md) |
+|  | Wiktextract (.jsonl) | 📝 | ✔ | ❌ | [wiktextract.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wiktextract.md) |
 |  | Wordset.org JSON directory | 📁 | ✔ |  | [wordset.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wordset.md) |
 |  | XDXF (.xdxf) | 📝 | ✔ | ❌ | [xdxf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/xdxf.md) |
 |  | Yomichan (.zip) | 📦 |  | ✔ | [yomichan.md](https://github.com/ilius/pyglossary/blob/master/doc/p/yomichan.md) |
