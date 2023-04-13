@@ -6,7 +6,6 @@
 |  | Almaany.com (SQLite3) | 🔢 | ✔ |  | [almaany.md](https://github.com/ilius/pyglossary/blob/master/doc/p/almaany.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/appledict.png" height="32"/> | AppleDict Source | 📁 |  | ✔ | [appledict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/appledict.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/appledict_bin.png" height="32"/> | AppleDict Binary | 🔢 | ✔ | ❌ | [appledict_bin.md](https://github.com/ilius/pyglossary/blob/master/doc/p/appledict_bin.md) |
-|  | Babylon (bdc) | 🔢 |  |  | [babylon_bdc.md](https://github.com/ilius/pyglossary/blob/master/doc/p/babylon_bdc.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/babylon_bgl.png" height="32"/> | Babylon (.BGL) | 🔢 | ✔ | ❌ | [babylon_bgl.md](https://github.com/ilius/pyglossary/blob/master/doc/p/babylon_bgl.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/cc_cedict.png" height="32"/> | CC-CEDICT | 📝 | ✔ | ❌ | [cc_cedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/cc_cedict.md) |
 |  | cc-kedict | 📝 | ✔ | ❌ | [cc_kedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/cc_kedict.md) |
@@ -40,10 +39,11 @@
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/stardict.png" height="32"/> | StarDict (.ifo) | 📁 | ✔ | ✔ | [stardict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict.md) |
 |  | StarDict Textual File (.xml) | 📝 | ✔ | ✔ | [stardict_textual.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict_textual.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/tabfile.png" height="32"/> | Tabfile (.txt, .dic) | 📝 | ✔ | ✔ | [tabfile.md](https://github.com/ilius/pyglossary/blob/master/doc/p/tabfile.md) |
-|  | Test Format File(.test) | 📝 | ✔ | ✔ | [testformat.md](https://github.com/ilius/pyglossary/blob/master/doc/p/testformat.md) |
 |  | Wiktextract (.jsonl) | 📝 | ✔ | ❌ | [wiktextract.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wiktextract.md) |
+|  | WordNet | 📁 | ✔ |  | [wordnet.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wordnet.md) |
 |  | Wordset.org JSON directory | 📁 | ✔ |  | [wordset.md](https://github.com/ilius/pyglossary/blob/master/doc/p/wordset.md) |
 |  | XDXF (.xdxf) | 📝 | ✔ | ❌ | [xdxf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/xdxf.md) |
+|  | XDXF Lax (.xdxf) | 📝 | ✔ |  | [xdxf_lax.md](https://github.com/ilius/pyglossary/blob/master/doc/p/xdxf_lax.md) |
 |  | Yomichan (.zip) | 📦 |  | ✔ | [yomichan.md](https://github.com/ilius/pyglossary/blob/master/doc/p/yomichan.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/zim.png" height="32"/> | Zim (.zim, for Kiwix) | 🔢 | ✔ |  | [zim.md](https://github.com/ilius/pyglossary/blob/master/doc/p/zim.md) |
 
