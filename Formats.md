@@ -6,6 +6,7 @@
 |  | Almaany.com (SQLite3) | 🔢 | ✔ |  | [almaany.md](https://github.com/ilius/pyglossary/blob/master/doc/p/almaany.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/appledict.png" height="32"/> | AppleDict Source | 📁 |  | ✔ | [appledict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/appledict.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/appledict_bin.png" height="32"/> | AppleDict Binary | 🔢 | ✔ | ❌ | [appledict_bin.md](https://github.com/ilius/pyglossary/blob/master/doc/p/appledict_bin.md) |
+|  | AyanDict SQLite | 🔢 | ✔ | ✔ | [ayandict_sqlite.md](https://github.com/ilius/pyglossary/blob/master/doc/p/ayandict_sqlite.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/babylon_bgl.png" height="32"/> | Babylon (.BGL) | 🔢 | ✔ | ❌ | [babylon_bgl.md](https://github.com/ilius/pyglossary/blob/master/doc/p/babylon_bgl.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/cc_cedict.png" height="32"/> | CC-CEDICT | 📝 | ✔ | ❌ | [cc_cedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/cc_cedict.md) |
 |  | cc-kedict | 📝 | ✔ | ❌ | [cc_kedict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/cc_kedict.md) |
@@ -35,6 +36,7 @@
 |  | JSON (.json) | 📝 |  | ✔ | [json.md](https://github.com/ilius/pyglossary/blob/master/doc/p/json.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/lingoes_ldf.png" height="32"/> | Lingoes Source (.ldf) | 📝 | ✔ | ✔ | [lingoes_ldf.md](https://github.com/ilius/pyglossary/blob/master/doc/p/lingoes_ldf.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/octopus_mdict.png" height="32"/> | Octopus MDict (.mdx) | 🔢 | ✔ | ❌ | [octopus_mdict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/octopus_mdict.md) |
+|  | QuickDic version 6 (.quickdic) | 🔢 | ✔ | ✔ | [quickdic6.md](https://github.com/ilius/pyglossary/blob/master/doc/p/quickdic6.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/sql.png" height="32"/> | SQL (.sql) | 📝 | ❌ | ✔ | [sql.md](https://github.com/ilius/pyglossary/blob/master/doc/p/sql.md) |
 | <img src="https://raw.githubusercontent.com/wiki/ilius/pyglossary/icons/stardict.png" height="32"/> | StarDict (.ifo) | 📁 | ✔ | ✔ | [stardict.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict.md) |
 |  | StarDict Textual File (.xml) | 📝 | ✔ | ✔ | [stardict_textual.md](https://github.com/ilius/pyglossary/blob/master/doc/p/stardict_textual.md) |
